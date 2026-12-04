@@ -68,7 +68,7 @@
 
 * **Round 1 Static Frontend:** HTML5, Tailwind CSS, Vanilla JavaScript (`ES6+`), Hind Siliguri & Plus Jakarta Sans typography, FontAwesome icons, inline SVG street maps & animated characters, HTML5 Geolocation API, and Web Speech API (`SpeechSynthesis` & `SpeechRecognition`).
 * **Planned Round 3 Backend & AI Stack (Dec 11–20):** Node.js / Express REST APIs, cloud database for real-time serial queues, mobile payment integration (bKash/Nagad/Rocket), and structured Bangla/English AI triage & speech synthesis over HTTPS.
-* **Version Control & Hosting:** GitHub (`UPOMA16/DaktarBondhu_Medical_and_Healthcare_AI_system`) with continuous static deployment on **Vercel** (`daktarbondhu.vercel.app`).
+* **Version Control & Hosting:** GitHub (`UPOMA16/DaktarBondhu`) with continuous static deployment on **Vercel** (`daktarbondhu.vercel.app`).
 
 ---
 
