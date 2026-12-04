@@ -1,78 +1,67 @@
 # DaktarBondhu (ডাক্তারবন্ধু)
 
-**An Inclusive, Bilingual Digital Healthcare Platform for Rural Communities, the Elderly, and Women**  
-**Competition:** BRAC University Computer Club (BUCC) — AETHERMIND 2026: The National Innovation Challenge  
-**Category:** 2.2 Medical & Healthcare  
-**UN SDG Alignment:** **SDG 3, Target 3.8** (Universal Health Coverage)  
-**Team:** `Team Shokhira` (`Sust_Shokhira`)  
-**Live Frontend Prototype:** [daktarbondhu.vercel.app](https://daktarbondhu.vercel.app)
+A simple, bilingual (Bangla & English) mobile healthcare app built for rural families, elderly people, and women in Bangladesh.
+
+- **Team:** Team Shokhira (`Sust_Shokhira`)
+- **Competition:** AETHERMIND 2026 — National Innovation Challenge (BUCC)
+- **Category:** Medical & Healthcare
+- **UN SDG Focus:** SDG 3, Target 3.8 (Universal Health Coverage)
+- **Live Prototype:** [daktarbondhu.vercel.app](https://daktarbondhu.vercel.app)
 
 ---
 
-## Team Members
+## Why We Built This
 
-* **Fatiha Tasnim Upoma**
-* **Ariba Sharaf Chowdhury**
-* **Faria Mahmood**
-* **Samia Rahman**
+In many rural and semi-urban parts of Bangladesh, getting basic medical help is still hard. Specialist doctors are mostly in big cities, people spend hours waiting in offline clinic queues, elderly patients often miss their medicines because prescriptions are hard to read, and many rural women do not have easy access to reliable maternal and menstrual health information in Bangla.
+
+We built **DaktarBondhu** to make healthcare easier to navigate on any regular smartphone, even on slow mobile networks.
 
 ---
 
-## Overview
+## What's Inside (6 Core Modules)
 
-**DaktarBondhu (ডাক্তারবন্ধু)** is a bilingual (**Bangla & English**), voice-assisted, mobile-first web healthcare platform designed to bridge the rural healthcare divide in Bangladesh. Built with an accessibility-first approach for rural households, elderly citizens, and women, the platform combines 24/7 emergency triage, specialist consultations prioritizing free and nearby doctors, offline chamber booking with 20% advance payment and live queue tracking, GPS hospital discovery, voice-guided medication reminders, an AI health assistant, and **Shastho Chorcha** prevention guides in a lightweight interface suited for low-end smartphones and variable rural network connections.
+1. **Online Health Service:** 24/7 emergency doctor call flow, plus specialist doctor listings that show **free (৳0)** and nearby doctors at the top.
+2. **Offline Chambers & Live Queue:** Browse nearby doctors and chambers, book with a **20% advance** (bKash, Nagad, or Rocket), check live serial progress (like `#12`) from home, and rate doctors after visits.
+3. **AI Health Bondhu:** Ask health questions by typing or speaking in Bangla or English and listen to the replies.
+4. **Nearby Hospitals:** GPS-based hospital finder with an interactive street map, distance, estimated travel time, quick call button, and Google Maps directions.
+5. **Health Tips (*Shastho Chorcha*):** 8 easy-to-follow prevention and nutrition topics (Dengue, Period Care, Nutrition, Child Care, Gastric, Diabetes & BP, Diarrhea/ORS, and Maternal Health) explained by animated cartoon doctors.
+6. **Medicine Reminder (*Oushodh Khao*):** Daily checklist (e.g., Napa, Seclo), a simple 12-hour alarm clock dial, and Bangla/English voice alerts.
+
+---
+
+## UN SDG 3 — Target 3.8
+
+Our project directly works toward **UN SDG 3, Target 3.8 (Universal Health Coverage)**:
+- **Lower Cost:** Highlights free doctors first and cuts upfront offline chamber booking costs to 20%.
+- **Better Access:** Helps rural families and women find nearby hospitals, emergency guidance, and Bangla health education.
+- **Safer Medicine Use:** Voice reminders help elderly patients take their daily medicines on time.
 
 ---
 
 ## Round 1 Scope & 10-Day Build Plan
 
-> **Rulebook Compliance Notice (Sections 3.2 & 5.3):**  
-> Prior to December 11, 2026 (12:00 PM), this repository contains **only the static Round 1 frontend UI mockup and documentation**. No functional backend, database, payment gateway, or live AI API code is included in Round 1; all interactive flows currently use client-side static mock data and browser APIs for UI demonstration.
->
-> During the **10-Day Product Building Phase (December 11–20, 2026)**, we will implement our backend REST APIs, cloud database for live doctor schedules & real-time queue counters, bKash/Nagad/Rocket payment workflows, and structured Bangla/English AI triage & voice services over HTTPS.
+> **Note for Round 1:** Right now, this repo only contains our **static frontend UI prototype** and documentation. All interactive screens (chat replies, bookings, map pins, and reminders) run on static mock data and browser APIs — no backend, database, or live AI API code is included before December 11.
+
+During the **10-day build phase (Dec 11–20)**, we plan to build the full working backend using open-source and API-friendly tools:
+- **Backend & Real-Time Queue:** Node.js, Express.js, and Socket.IO
+- **Database:** PostgreSQL / Supabase
+- **Maps:** OpenStreetMap + Leaflet.js + Overpass API
+- **AI & Prescription Reading:** Structured Bangla/English triage API + Tesseract.js (open-source OCR)
+- **Payments:** bKash / Nagad / Rocket / SSLCommerz sandbox integration
 
 ---
 
-## Core Modules & Features
+## Current Tech Stack (Round 1 Frontend)
 
-* **Bilingual UX (Bangla & English):** Instant language toggle across authentication, navigation, cards, labels, and spoken prompts.
-* **Online Health Service & 24/7 Emergency Call:** Direct live audio/video emergency call flow with specialist referrals, plus specialist listings that prioritize **FREE (৳0)** and nearest doctors first.
-* **Offline Chambers & Live Queue Tracking:** Browse local doctors and chambers, reduce upfront cost to a **20% advance payment** via **bKash, Nagad, or Rocket**, monitor live serial progress (`#12`) from home, and submit star ratings after visits.
-* **AI Health Bondhu:** Voice or text-based Bangla/English symptom guidance with spoken playback (*static UI demo in Round 1; structured AI triage engine planned for Round 3*).
-* **GPS Nearby Hospital Locator:** Interactive Google Maps-style inline SVG street map displaying nearby hospitals, distances, estimated travel time, turn-by-turn route summary, direct calling, and Google Maps direction links.
-* **Health Tips (*Shastho Chorcha*):** Eight categorized Bangla/English prevention and nutrition guides (Dengue, Menstrual Health, Nutrition, Child Care, Gastric, Diabetes & BP, Diarrhea/ORS, and Maternal/Breast Cancer Awareness) presented with animated talking cartoon doctors.
-* **Voice-Guided Medicine Reminder (*Oushodh Khao*):** Daily dose checklist (e.g., Napa, Seclo), interactive circular 12-hour alarm clock dial (AM/PM & duration days), and automatic Bangla/English spoken voice reminders.
+- HTML5, Tailwind CSS, Vanilla JavaScript (`ES6+`)
+- Google Fonts (*Hind Siliguri* & *Plus Jakarta Sans*) and FontAwesome icons
+- Inline SVG maps & animated cartoon doctors
+- Browser HTML5 Geolocation API & Web Speech API (`SpeechSynthesis` & `SpeechRecognition`)
+- Hosted on **Vercel** from GitHub (`UPOMA16/DaktarBondhu`)
 
 ---
 
-## UN SDG Alignment — Goal 3, Target 3.8
-
-**Target 3.8:** *Achieve universal health coverage, including financial risk protection, access to quality essential health-care services and access to safe, effective, quality and affordable essential medicines and vaccines for all.*
-
-* **Financial Risk Protection:** Prioritizes FREE (`৳0`) public/community doctors and lowers offline chamber upfront costs to a 20% advance payment.
-* **Quality Essential Healthcare:** Connects rural households, seniors, and women to 24/7 emergency triage, nearby hospitals, and maternal/preventive health guides (*Shastho Chorcha*).
-* **Safe & Effective Medicine Adherence:** Automated Bangla voice medication alerts (*Oushodh Khao*) help elderly patients manage chronic conditions like diabetes and hypertension safely.
-
----
-
-## Target Audience
-
-* **Rural Residents & Elderly Citizens:** Seniors managing chronic illnesses who benefit from clear Bangla prompts, large touch targets, and spoken medication reminders.
-* **Rural Women & Mothers:** Women seeking accessible maternal and menstrual health guidance, female specialist options, and stigma-free health education in Bangla.
-* **Family Caregivers:** Urban or expatriate family members remotely managing appointments, payments, and medicine schedules for parents.
-* **Healthcare Partners:** District and upazila clinics, diagnostic centers, and doctors seeking structured digital queue workflows.
-
----
-
-## Architecture & Tech Stack
-
-* **Round 1 Static Frontend:** HTML5, Tailwind CSS, Vanilla JavaScript (`ES6+`), Hind Siliguri & Plus Jakarta Sans typography, FontAwesome icons, inline SVG street maps & animated characters, HTML5 Geolocation API, and Web Speech API (`SpeechSynthesis` & `SpeechRecognition`).
-* **Planned Round 3 Backend & AI Stack (Dec 11–20):** Node.js / Express REST APIs, cloud database for real-time serial queues, mobile payment integration (bKash/Nagad/Rocket), and structured Bangla/English AI triage & speech synthesis over HTTPS.
-* **Version Control & Hosting:** GitHub (`UPOMA16/DaktarBondhu`) with continuous static deployment on **Vercel** (`daktarbondhu.vercel.app`).
-
----
-
-## Project Structure
+## Folder Structure
 
 ```text
 .
@@ -102,16 +91,22 @@
 
 ---
 
-## AI & Third-Party Tools Disclosure (Rulebook Section 7.2)
+## Team Members
 
-In full compliance with Aethermind 2026 Section 7.2, the following open-source libraries, browser APIs, and AI tools were used in preparing our Round 1 static frontend prototype, documentation, and pitch media:
+- **Fatiha Tasnim Upoma**
+- **Ariba Sharaf Chowdhury**
+- **Faria Mahmood**
+- **Samia Rahman**
 
-* **Open-Source Libraries & Assets:** Tailwind CSS (CDN), FontAwesome 6 (Icons), Google Fonts (*Hind Siliguri* & *Plus Jakarta Sans*).
-* **Browser & Platform Services:** HTML5 Geolocation API, Web Speech API (`SpeechSynthesis` & `SpeechRecognition`), Vercel Static Hosting, Google Maps deep links.
-* **AI Assistance:** Generative AI tools were used to assist with frontend code structuring, documentation formatting, pitch script editing, and AI-generated narration/visual characters in the Round 1 pitch video (clearly labeled in the video).
+---
+
+## Tools & AI Disclosure
+
+- **Open-Source Libraries & APIs:** Tailwind CSS, FontAwesome 6, Google Fonts, HTML5 Geolocation API, Web Speech API, Vercel, Google Maps links.
+- **AI Tools Used:** We used AI assistants to help organize our frontend code, refine documentation and our pitch script, and generate voice/cartoon visuals for our Round 1 pitch video (labeled in the video).
 
 ---
 
 ## License
 
-This project is open source and licensed under the [MIT License](LICENSE).
+This project is open source under the [MIT License](LICENSE).
