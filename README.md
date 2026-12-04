@@ -1,6 +1,6 @@
 # DaktarBondhu (ডাক্তারবন্ধু)
 
-A simple, bilingual (Bangla & English) mobile healthcare app built for rural families, elderly people, and women in Bangladesh.
+A simple, bilingual (Bangla & English) mobile healthcare app built specially for rural families, elderly people, and women in Bangladesh.
 
 - **Team:** Team Shokhira (`Sust_Shokhira`)
 - **Competition:** AETHERMIND 2026 — National Innovation Challenge (BUCC)
