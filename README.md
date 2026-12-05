@@ -5,7 +5,7 @@ A simple, bilingual (Bangla & English) mobile healthcare app built specially for
 - **Team:** Team Shokhira (`Sust_Shokhira`)
 - **Competition:** AETHERMIND 2026 — National Innovation Challenge (BUCC)
 - **Category:** Medical & Healthcare
-- **UN SDG Focus:** SDG 3, Target 3.8 (Universal Health Coverage)
+- **UN SDG Focus:** SDG 3, Target 3.8 (Universal Health Coverage) ,SDG 10(Reduced Inequalities)
 - **Live Prototype:** [daktarbondhu.vercel.app](https://daktarbondhu.vercel.app)
 
 ---
