@@ -104,7 +104,7 @@ During the **10-day build phase (Dec 11–20)**, we plan to build the full worki
 
 - **Open-Source Libraries & APIs:** Tailwind CSS, FontAwesome 6, Google Fonts, HTML5 Geolocation API, Web Speech API, Vercel, Google Maps links.
 - **AI Tools Used:** We used AI assistants to help organize our frontend code, refine documentation and our pitch script, and generate voice/cartoon visuals for our Round 1 pitch video (labeled in the video).
-
+- **Pitch Video Visuals:** Visuals throughout the Round 1 pitch video were generated using HyperFrames (labeled as `AI-Generated Visuals (HyperFrames)`).
 ---
 
 ## License
